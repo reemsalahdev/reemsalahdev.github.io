@@ -30,6 +30,10 @@
   .designs { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
   .designs img { width:100%; border-radius:8px; border:1px solid var(--line); }
   .ar { direction:rtl; text-align:right; font-size:14px; color:var(--muted); }
+  .job { padding:10px 0; border-bottom:1px dashed var(--line); }
+  .job:last-child { border-bottom:0; }
+  .jt { font-size:15px; } .jd { color:var(--muted); font-size:13px; }
+  .job p { margin:4px 0 0; color:var(--muted); font-size:14px; }
   footer { padding:28px 0 40px; color:var(--muted); font-size:14px; }
   footer a { color:var(--accent); }
 </style>
@@ -50,6 +54,8 @@
 </header>
 
 <nav><div class="wrap">
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
   <a href="#web">Websites</a>
   <a href="#video">Video</a>
   <a href="#design">Design</a>
@@ -57,6 +63,34 @@
 </div></nav>
 
 <main class="wrap">
+
+<section id="about">
+  <h2>About</h2>
+  <p>B.Sc. in Software Development from the Islamic University of Gaza (2020–2025), CGPA 92.97%, ranked 2nd in my class. My graduation project was graded 100/100.</p>
+  <p>I work across support, sales, content and web: I help customers on software and telecom platforms, build websites and data tools, and edit short videos for social media. I work in Arabic and English, remotely or on-site in Gaza.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="job"><div class="jt"><b>Sales Representative</b> · BringUs (e-commerce, POS and inventory SaaS)</div><div class="jd">Apr 2026 – Present</div>
+      <p>Explain the platform to merchants, run demos and 15-day trials, and follow every lead in the CRM until it subscribes.</p></div>
+    <div class="job"><div class="jt"><b>Technical Support Specialist</b> · Live Mobile (internet provider)</div><div class="jd">Jul 2026 – Oct 2026</div>
+      <p>Troubleshot subscriber issues through the support dashboard and reconciled accounts across 20+ network sites against billing files.</p></div>
+    <div class="job"><div class="jt"><b>Marketing &amp; Operations Specialist</b> · Qatra Educational Platform</div><div class="jd">Oct 2026 – Present</div>
+      <p>Track registrations, payments and referral commissions in Excel, and plan weekly student activities.</p></div>
+    <div class="job"><div class="jt"><b>Social Media Manager &amp; Video Creator</b> · Al-Taleb Al-Mujtahid Academy / Full Mark</div><div class="jd">Jun 2026 – Present</div>
+      <p>Manage a community of 11K+ students and parents and produce short educational videos. Built the team's internal workspace (Mojtahed Command Center).</p></div>
+    <div class="job"><div class="jt"><b>Database Developer</b> · Rana Salameh Educational Center</div><div class="jd">Apr 2026 – May 2026</div>
+      <p>Built an Access/Airtable system (13 tables, 6 financial reports) and digitized records for 500+ students.</p></div>
+    <div class="job"><div class="jt"><b>Freelance Front-End Developer</b> · Self-employed</div><div class="jd">Jan 2026 – Present</div>
+      <p>Client websites, including AM LIMO (Belgium) and the Jomla Mart website (Jordan).</p></div>
+    <div class="job"><div class="jt"><b>Data Entry Specialist (Volunteer)</b> · Educational centers</div><div class="jd">Jan 2026 – Present</div>
+      <p>Digitize paper records and prepare Excel question banks for 6+ subjects.</p></div>
+    <div class="job"><div class="jt"><b>Front-End Software Engineer</b> · Social Rehabilitation and Training Association, Gaza</div><div class="jd">May 2025 – Aug 2025</div>
+      <p>Built website pages and components and maintained WordPress sites.</p></div>
+  </div>
+</section>
 
 <section id="web">
   <h2>Websites</h2>
@@ -115,6 +149,24 @@
     <div class="card"><img src="img/access-1.png" alt="Access system main menu" loading="lazy"><div class="body"><p>Main menu (Arabic interface)</p></div></div>
     <div class="card"><img src="img/access-2.png" alt="Access system table relationships" loading="lazy"><div class="body"><p>Table relationships</p></div></div>
   </div>
+</section>
+
+<section id="projects">
+  <h2>More projects</h2>
+  <p class="lead">Code on <a href="https://github.com/reemsalahdev" style="color:var(--accent)">GitHub</a>.</p>
+  <div class="grid">
+    <div class="card"><div class="body"><h3>GazaKidMindCanvas</h3><p>Graduation project (100/100): a platform that analyzes children's drawings.</p><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><br><a href="https://github.com/reemsalahdev/GazaKidMindCanvas" target="_blank" rel="noopener">Code →</a></div></div>
+    <div class="card"><div class="body"><h3>ShopNest</h3><p>Online store with an admin dashboard and Stripe test payments.</p><span class="tag">React</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><br><a href="https://github.com/reemsalahdev/shopnest" target="_blank" rel="noopener">Code →</a></div></div>
+    <div class="card"><div class="body"><h3>Flowboard</h3><p>Task board app.</p><span class="tag">React</span><br><a href="https://reemsalahdev.github.io/flowboard/" target="_blank" rel="noopener">Live →</a></div></div>
+    <div class="card"><div class="body"><h3>CineScope</h3><p>Movie browsing app.</p><span class="tag">React</span><br><a href="https://reemsalahdev.github.io/cinescope/" target="_blank" rel="noopener">Live →</a></div></div>
+    <div class="card"><div class="body"><h3>Medications Directory API</h3><p>REST API with authentication and Swagger docs.</p><span class="tag">Node.js</span><span class="tag">MongoDB</span><br><a href="https://github.com/reemsalahdev/medications-directory-api" target="_blank" rel="noopener">Code →</a></div></div>
+    <div class="card"><div class="body"><h3>Orders Desktop App</h3><p>Desktop app for managing orders.</p><span class="tag">JavaFX</span><span class="tag">MySQL</span><br><a href="https://github.com/reemsalahdev/javafx-orders-desktop-app" target="_blank" rel="noopener">Code →</a></div></div>
+  </div>
+</section>
+
+<section id="certs">
+  <h2>Certificates</h2>
+  <p>UI/UX Principles &amp; Design (Edraak) · FWD Web Development track · Claude Code in Action, Claude Code 101, AI Fluency (Anthropic) · ICDL</p>
 </section>
 
 </main>
